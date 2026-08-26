@@ -6,5 +6,6 @@ import { UwuComponent } from './ola/uwu/uwu';
 export const routes: Routes = [
     { path: '', component: AppComponent },
     { path: 'uwu', component: UwuComponent },
-    { path: '**', redirectTo: '' }
+    { path: '**', redirectTo: '' },
+    { path: 'api', component: UwuComponent }
 ];
