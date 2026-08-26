@@ -1,0 +1,74 @@
+{
+  "hash": "3d8521ab",
+  "configHash": "b4bfdb9c",
+  "lockfileHash": "8f5f6652",
+  "browserHash": "def7ee4d",
+  "optimized": {
+    "@angular/common": {
+      "src": "../../../../../../node_modules/@angular/common/fesm2022/common.mjs",
+      "file": "@angular_common.js",
+      "fileHash": "b27afebd",
+      "needsInterop": false
+    },
+    "@angular/common/http": {
+      "src": "../../../../../../node_modules/@angular/common/fesm2022/http.mjs",
+      "file": "@angular_common_http.js",
+      "fileHash": "95b0ec49",
+      "needsInterop": false
+    },
+    "@angular/core": {
+      "src": "../../../../../../node_modules/@angular/core/fesm2022/core.mjs",
+      "file": "@angular_core.js",
+      "fileHash": "0368e607",
+      "needsInterop": false
+    },
+    "@angular/forms": {
+      "src": "../../../../../../node_modules/@angular/forms/fesm2022/forms.mjs",
+      "file": "@angular_forms.js",
+      "fileHash": "c476aab9",
+      "needsInterop": false
+    },
+    "@angular/platform-browser": {
+      "src": "../../../../../../node_modules/@angular/platform-browser/fesm2022/platform-browser.mjs",
+      "file": "@angular_platform-browser.js",
+      "fileHash": "0988a56f",
+      "needsInterop": false
+    },
+    "@angular/router": {
+      "src": "../../../../../../node_modules/@angular/router/fesm2022/router.mjs",
+      "file": "@angular_router.js",
+      "fileHash": "2f3b89c5",
+      "needsInterop": false
+    }
+  },
+  "chunks": {
+    "_xhr-chunk-C97me1Ta": {
+      "file": "_xhr-chunk-C97me1Ta.js",
+      "isDynamicEntry": false
+    },
+    "common-BSuR4nHb": {
+      "file": "common-BSuR4nHb.js",
+      "isDynamicEntry": false
+    },
+    "core-EHxc4HBG": {
+      "file": "core-EHxc4HBG.js",
+      "isDynamicEntry": false
+    },
+    "createObject-BAaG7RYW": {
+      "file": "createObject-BAaG7RYW.js",
+      "isDynamicEntry": false
+    },
+    "from-B3_yrqxc": {
+      "file": "from-B3_yrqxc.js",
+      "isDynamicEntry": false
+    },
+    "http-C6ccvLQ2": {
+      "file": "http-C6ccvLQ2.js",
+      "isDynamicEntry": false
+    },
+    "platform-browser-B0UHo9-j": {
+      "file": "platform-browser-B0UHo9-j.js",
+      "isDynamicEntry": false
+    }
+  }
+}
